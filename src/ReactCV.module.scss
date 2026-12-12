@@ -30,10 +30,35 @@
     }
 
     .language {
-        color: #485fc7;
+        display: inline-flex;
+        margin-left: 1rem;
+        padding: 3px;
+        border-radius: 999px;
+        background: hsl(0, 0%, 88%);
 
-        margin-left: 0.8rem;
-        font-size: 1.8rem;
+        button {
+            border: 0;
+            border-radius: 999px;
+            padding: 0.2rem 0.85rem;
+            background: transparent;
+            color: hsl(0, 0%, 45%);
+            font-size: 0.85rem;
+            font-weight: 600;
+            line-height: 1.4;
+            cursor: pointer;
+            transition: background-color 0.15s, color 0.15s;
+
+            &:hover {
+                color: hsl(0, 0%, 21%);
+            }
+        }
+
+        .languageActive,
+        .languageActive:hover {
+            background: #485fc7;
+            color: white;
+            cursor: default;
+        }
     }
 }
 
@@ -65,7 +90,16 @@
 }
 
 .sectionTitle {
-    margin-top: 1rem;
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem !important;
+}
+
+.sectionContainer + .sectionContainer .sectionTitle {
+    margin-top: 2.5rem;
+}
+
+.sectionDivider {
+    margin: 0 0 1.25rem !important;
 }
 
 .contactListContainer {
@@ -76,7 +110,7 @@
 }
 
 .sectionContainer {
-    margin: 1rem;
+    margin: 1.5rem 1rem;
 }
 
 .contactListItemContent {
@@ -89,17 +123,10 @@
     flex-direction: column;
     align-items: center;
     margin-left: 1.5rem;
-    padding: 8px 8px 6px;
+    padding: 8px;
     background: #fff;
     border-radius: 8px;
     line-height: 0;
-}
-
-.qrCodeLabel {
-    margin-top: 6px;
-    font-size: 0.7rem;
-    line-height: 1.2;
-    color: hsl(0, 0%, 29%);
 }
 
 @media screen and (max-width: 768px) {
@@ -122,7 +149,38 @@
 
 .companyMeta,
 .projectMeta {
-    padding: 1rem;
+    padding-left: 0.5rem;
+}
+
+.listItem:not(:last-child) {
+    margin-bottom: 2rem !important;
+}
+
+.shortItem:not(:last-child) {
+    margin-bottom: 1.25rem !important;
+}
+
+.compactItem {
+    &:not(:last-child) {
+        margin-bottom: 0.75rem !important;
+    }
+
+    .companyTitle {
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+    }
+}
+
+.projectGroupHeader {
+    margin-bottom: 0 !important;
+}
+
+.projectItem + .projectItem {
+    margin-top: 0.75rem;
+}
+
+.projectDescription {
+    margin: 0.15rem 0 0 0.75rem;
 }
 
 .projectTitle {
@@ -130,13 +188,17 @@
 }
 
 .sectionContent {
-    padding: 1rem;
+    padding: 0 1rem;
     white-space: pre-line;
 }
 
-.divider {
+.sectionContent + .sectionContent {
     margin-top: 1rem;
-    margin-bottom: 1rem;
+}
+
+.divider {
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.75rem !important;
     border: 0;
     border-top: 1px solid hsl(0, 0%, 71%);
     max-width: 500px;
@@ -148,12 +210,13 @@ hr {
     margin: 0;
 }
 
-.project-group:not(:first-of-type) {
-    margin-top: 30px;
+.project-group + .project-group {
+    margin-top: 2rem;
 }
 
+/* Bulma .tags has -0.5rem bottom margin, so this leaves ~0.75rem above the text */
 .descriptionTags {
-    margin: 0.5rem 0;
+    margin: 0 0 1.25rem;
 }
 
 .description,

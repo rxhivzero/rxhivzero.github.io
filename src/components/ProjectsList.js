@@ -30,7 +30,12 @@ export default class ProjectsList extends React.Component {
                                     Styles['project-group'],
                                 )}
                             >
-                                <div className={mergeClassNames(BulmaCSS.content)}>
+                                <div
+                                    className={mergeClassNames(
+                                        BulmaCSS.content,
+                                        Styles.projectGroupHeader,
+                                    )}
+                                >
                                     <div className={mergeClassNames(BulmaCSS['is-marginless'])}>
                                         <h5
                                             className={mergeClassNames(
@@ -57,6 +62,7 @@ export default class ProjectsList extends React.Component {
                                                 key={index}
                                                 className={mergeClassNames(
                                                     BulmaCSS['u-full-width'],
+                                                    Styles.projectItem,
                                                     Styles.avoidBreakingOnPrint,
                                                 )}
                                             >
@@ -79,7 +85,9 @@ export default class ProjectsList extends React.Component {
                                                     )}
                                                 </h6>
                                                 {description ? (
-                                                    <div style={{ margin: 10 }}>{description}</div>
+                                                    <div className={Styles.projectDescription}>
+                                                        {description}
+                                                    </div>
                                                 ) : null}
                                             </div>
                                         );

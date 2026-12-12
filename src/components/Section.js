@@ -62,7 +62,7 @@ export default class Section extends React.Component {
                             </span>
                             {this.props.title}
                         </h4>
-                        <hr className={Styles.diver} />
+                        <hr className={Styles.sectionDivider} />
                         {this.props.content && (
                             <div className={mergeClassNames(Styles.sectionContent)}>
                                 {typeof this.props.content === 'string' ? (

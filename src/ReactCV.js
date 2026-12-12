@@ -8,7 +8,12 @@ import ProjectsList from '@src/components/ProjectsList';
 import TagsList from '@src/components/TagsList';
 import CommonList from '@src/components/CommonList';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faDownload, faLanguage } from '@fortawesome/free-solid-svg-icons';
+import { faDownload } from '@fortawesome/free-solid-svg-icons';
+
+const LANGUAGES = [
+    { code: 'zh-TW', label: '中文' },
+    { code: 'en', label: 'EN' },
+];
 
 // The QR code always points at the published site, also in the PDF and on localhost.
 const ONLINE_CV_URL = 'https://rxhivzero.github.io/online-react-cv/';
@@ -26,8 +31,8 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
     const pdfLang = i18n.language === 'zh-TW' ? 'zh-TW' : 'en';
     const pdfName = `Kai_Shih_Resume_${pdfLang}.pdf`;
 
-    const handleLanguageChange = () => {
-        const newLang = i18n.language === 'zh-TW' ? 'en' : 'zh-TW';
+    const handleLanguageChange = (newLang) => {
+        if (newLang === pdfLang) return;
         i18n.changeLanguage(newLang);
 
         const urlParams = new URLSearchParams(window.location.search);
@@ -46,8 +51,18 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
                     <FontAwesomeIcon icon={faDownload} className={Styles.downloadIcon} />
                     <div className={Styles.downloadText}>{t('download')}</div>
                 </a>
-                <div className={Styles.language} onClick={handleLanguageChange}>
-                    <FontAwesomeIcon icon={faLanguage} />
+                <div className={Styles.language} role="group" aria-label="Language">
+                    {LANGUAGES.map(({ code, label }) => (
+                        <button
+                            key={code}
+                            type="button"
+                            className={pdfLang === code ? Styles.languageActive : undefined}
+                            aria-pressed={pdfLang === code}
+                            onClick={() => handleLanguageChange(code)}
+                        >
+                            {label}
+                        </button>
+                    ))}
                 </div>
             </div>
             <div className={Styles.cvContainer}>

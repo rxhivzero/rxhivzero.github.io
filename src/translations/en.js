@@ -1,7 +1,7 @@
 import image from 'image.png';
 
 const en = {
-    download: 'Download',
+    download: 'Download PDF',
     scanQr: 'Scan to view online',
     cvData: {
         personalData: {

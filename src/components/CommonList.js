@@ -46,32 +46,43 @@ export default class CommonList extends React.Component {
                         const heading = companyFirst ? authorityNode : title;
                         const subheading = companyFirst ? title : authorityNode;
 
+                        // Items without a heading row (e.g. awards) are rendered as a compact one-line list.
+                        const compact = !heading && !rightSide;
+
                         return (
                             <div
                                 key={index}
-                                className={mergeClassNames(BulmaCSS.content, Styles.printItem)}
+                                className={mergeClassNames(
+                                    BulmaCSS.content,
+                                    Styles.printItem,
+                                    Styles.listItem,
+                                    compact && Styles.compactItem,
+                                    !compact && !description && Styles.shortItem,
+                                )}
                             >
-                                <div
-                                    className={mergeClassNames(
-                                        BulmaCSS.level,
-                                        BulmaCSS['is-marginless'],
-                                        BulmaCSS['is-paddingless'],
-                                    )}
-                                >
-                                    <h5
+                                {!compact && (
+                                    <div
                                         className={mergeClassNames(
-                                            BulmaCSS.title,
+                                            BulmaCSS.level,
                                             BulmaCSS['is-marginless'],
-                                            BulmaCSS['level-left'],
-                                            BulmaCSS['is-size-5'],
+                                            BulmaCSS['is-paddingless'],
                                         )}
                                     >
-                                        {heading}
-                                    </h5>
-                                    <span className={mergeClassNames(BulmaCSS['level-right'])}>
-                                        {rightSide}
-                                    </span>
-                                </div>
+                                        <h5
+                                            className={mergeClassNames(
+                                                BulmaCSS.title,
+                                                BulmaCSS['is-marginless'],
+                                                BulmaCSS['level-left'],
+                                                BulmaCSS['is-size-5'],
+                                            )}
+                                        >
+                                            {heading}
+                                        </h5>
+                                        <span className={mergeClassNames(BulmaCSS['level-right'])}>
+                                            {rightSide}
+                                        </span>
+                                    </div>
+                                )}
                                 <h6
                                     className={mergeClassNames(
                                         BulmaCSS.subtitle,

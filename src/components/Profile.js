@@ -93,9 +93,10 @@ export default class Profile extends React.Component {
                                                 href={qrUrl}
                                                 target="_blank"
                                                 rel="noreferrer"
+                                                aria-label={qrLabel}
+                                                title={qrLabel}
                                             >
                                                 <QRCodeSVG value={qrUrl} size={88} level="M" />
-                                                <span className={Styles.qrCodeLabel}>{qrLabel}</span>
                                             </a>
                                         </div>
                                     )}

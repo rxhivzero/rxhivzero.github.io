@@ -1,7 +1,7 @@
 import image from 'image.png';
 
 const tw = {
-    download: '下載',
+    download: '下載 PDF',
     scanQr: '掃描開啟線上履歷',
     cvData: {
         personalData: {
