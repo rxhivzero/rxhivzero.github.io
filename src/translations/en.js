@@ -2,6 +2,7 @@ import image from 'image.png';
 
 const en = {
     download: 'Download',
+    scanQr: 'Scan to view online',
     cvData: {
         personalData: {
             name: '施凱中 Kai',
@@ -48,7 +49,7 @@ const en = {
                             'MCP',
                         ],
                         description:
-                            "Full stack development and operation of the [VicOne corporate website](https://vicone.com/) and the [LAB R7 website](https://lab-r7.vicone.com/) for VicOne, a Trend Micro subsidiary. Led the migration from the legacy ASP.NET / SQL Server site to an in-house CMS and static site architecture, and contributed to the [automotive & Physical AI cloud security platform](https://vicone.com/products/xnexus/).\nAI agents & automated publishing: built an MCP server for the CMS (10+ tools) and Claude Skills such as /seo-skill, /geo-skill and /publish-article-skill, so AI agents can operate the back office through MCP; paste an external article URL and an AI agent scrapes the content, drafts the title, summary and hero image, maps tags and authors, and creates the article.\nSEO & GEO automation: pre-save SEO/GEO checks on every article; AI generates llms.txt and JSON-LD structured data from site content; a site-audit tool scans sitemap coverage, orphan pages, broken links and redirect chains.\nWebsite migration & in-house CMS: planned a three-phase migration (content → core pages → full site) from SQL Server to PostgreSQL with Python migration scripts, coordinating engineering, marketing and localization teams; built a multilingual CMS (English, Chinese, Japanese) with React, Node.js / Express and PostgreSQL that manages articles, tags, authors, partners, resources and 301 redirects, with one back office serving both VicOne and LAB R7.\nStatic site, CI/CD & performance: Eleventy generates a ~1,200-page trilingual site; a one-click build in the back office runs EventBridge → Lambda → an EKS build job and deploys to S3 / Amplify; built GitHub Actions CI/CD for the new site and the legacy ASP.NET (C#) site; cut full builds from 180s to 30s and shrank the Docker image npm layer from 352 MB to about 30 MB.\nWebsite security: fixed vulnerabilities found by vulnerability scans, remediated web weaknesses such as XSS and injection, and configured protections such as WAF and CSP.\nOther projects: contributed to the frontend of [xNexus](https://vicone.com/products/xnexus/), VicOne's vehicle security operations center (VSOC) platform that helps automakers monitor security events across connected fleets and detect, investigate and respond to anomalies (React, TypeScript, Nx monorepo, multilingual UI); built the [Robotic Hacking Community website](https://robotichackingcommunity.com/) and its [Physical AI vulnerability database](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html).\nTech: React, TypeScript, Eleventy, Node.js, C# ASP.NET, PostgreSQL, AWS (EKS, Lambda, EventBridge, S3, Amplify), Terraform, Helm, Docker, GitHub Actions, MCP, Claude Code, Python.",
+                            "Full stack development and operation of the [VicOne corporate website](https://vicone.com/) and the [LAB R7 website](https://lab-r7.vicone.com/) for VicOne, a Trend Micro subsidiary. Led the migration from the legacy ASP.NET / SQL Server site to an in-house CMS and static site architecture, and contributed to the [automotive & Physical AI cloud security platform](https://vicone.com/products/xnexus/).\nAI agents & automated publishing: built an MCP server for the CMS (10+ tools) and Claude Skills such as /seo-skill, /geo-skill and /publish-article-skill, so AI agents can operate the back office through MCP; paste an external article URL and an AI agent scrapes the content, drafts the title, summary and hero image, maps tags and authors, and creates the article.\nSEO & GEO automation: pre-save SEO/GEO checks on every article; AI generates llms.txt and JSON-LD structured data from site content; a site-audit tool scans sitemap coverage, orphan pages, broken links and redirect chains.\nWebsite migration & in-house CMS: planned a three-phase migration (content → core pages → full site) from SQL Server to PostgreSQL with Python migration scripts, coordinating engineering, marketing and localization teams; built a multilingual CMS (English, Chinese, Japanese) with React, Node.js / Express and PostgreSQL that manages articles, tags, authors, partners, resources and 301 redirects, with one back office serving both VicOne and LAB R7.\nStatic site, CI/CD & performance: Eleventy generates a ~1,200-page trilingual site; a one-click build in the back office runs EventBridge → Lambda → an EKS build job and deploys to S3 / Amplify; built GitHub Actions CI/CD for the new site and the legacy ASP.NET (C#) site; cut full builds from 180s to 30s and shrank the Docker image npm layer from 352 MB to about 30 MB.\nWebsite security: fixed vulnerabilities found by vulnerability scans, remediated web weaknesses such as XSS and injection, and configured protections such as WAF and CSP.\nOther projects: contributed to the frontend of [xNexus](https://vicone.com/products/xnexus/), VicOne's vehicle security operations center (VSOC) platform that helps automakers monitor security events across connected fleets and detect, investigate and respond to anomalies (React, TypeScript, Nx monorepo, multilingual UI); built the [Robotic Hacking Community website](https://robotichackingcommunity.com/) and its [Physical AI vulnerability database](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html).\nTech: React, TypeScript, Eleventy, Node.js, C# ASP.NET, PostgreSQL, AWS (EKS, Lambda, EventBridge, S3, Amplify), Docker, GitHub Actions, Claude Code, Python.",
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -56,9 +57,9 @@ const en = {
                         companyWebSite: '',
                         companyMeta: '',
                         datesBetween: '2021.02 - 2024.11',
-                        descriptionTags: ['React', 'React Native', 'Vue', 'Flutter'],
+                        descriptionTags: ['React', 'Flutter', 'Vue', 'Native apps'],
                         description:
-                            'Built web and mobile apps for the [Ubit Bitcoin wallet](https://ubitme.com/) and a gaming platform, switching between React, React Native, Flutter and Vue as each product required while keeping quality and delivery speed consistent across platforms.\nUbit Bitcoin wallet: built a crypto payment wallet in Flutter from a single codebase for iOS, Android and web, covering send and receive, QR code payments, multi-currency support with live exchange rates, and KYC identity verification.\nGaming platform: built the web version in React and the iOS / Android apps in React Native, with third-party payment integration.\nMarketing & brand sites: built product landing pages and brand websites in Vue.\nPerformance & quality: owned frontend performance tuning and cross-platform compatibility testing.\nTech: React, React Native, Flutter (Dart), Vue.',
+                            'Built web and mobile apps for the [Ubit Bitcoin wallet](https://ubitme.com/) and a cryptocurrency exchange, switching between React, Flutter, Vue and native mobile development as each product required while keeping quality and delivery speed consistent across platforms.\nUbit Bitcoin wallet: built a crypto payment wallet in Flutter from a single codebase for iOS, Android and web, covering send and receive, QR code payments, multi-currency support with live exchange rates, and KYC identity verification.\nCrypto exchange: built the web version in React and native iOS / Android apps, with third-party payment integration.\nMarketing & brand sites: built product landing pages and brand websites in Vue.\nPerformance & quality: owned frontend performance tuning and cross-platform compatibility testing.\nTech: React, Flutter (Dart), Vue, native iOS / Android.',
                     },
                     {
                         title: 'Frontend Lead',
@@ -68,7 +69,7 @@ const en = {
                         datesBetween: '2020.03 - 2020.11',
                         descriptionTags: ['React', 'Vue'],
                         description:
-                            'Led a frontend team of 5-8 engineers building the [Teaches](https://teaches.cc/) online learning platform and its [admin dashboard](https://teaches.cc/admin/login), and drove frontend architecture and technical decisions.\nTeam leadership: assigned tasks, owned code review and set frontend development standards (code style, component conventions, Git workflow).\nLearning platform: course listings, course crowdfunding and checkout flows.\nAdmin dashboard: course, user and order management.\nFrontend architecture: designed the React and Vue project architecture and unified components and workflows.\nTech: React, Vue.',
+                            'Led a frontend team of 5-8 engineers building the [Teaches](https://teaches.cc/) online learning platform and its [admin dashboard](https://teaches.cc/features), and drove frontend architecture and technical decisions.\nTeam leadership: assigned tasks, owned code review and set frontend development standards (code style, component conventions, Git workflow).\nLearning platform: course listings, live-streamed classes, course crowdfunding and checkout flows.\nAdmin dashboard: course, user and order management.\nFrontend architecture: designed the React and Vue project architecture and unified components and workflows.\nTech: React, Vue.',
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -98,7 +99,7 @@ const en = {
                         datesBetween: '2015.06 - 2017.02',
                         descriptionTags: ['React', 'Node.js'],
                         description:
-                            'Built web and back-office systems for brokerage trading platforms, including [E.SUN Securities smart order](https://www.esunsec.com.tw/event/smart-intro/index.html) and [SinoPac Securities mobile trading](https://www.sinotrade.com.tw/ec/20161006/index.html).\nTrading frontend: built web apps in React, embedded in mobile apps via WebView.\nBack office: built backend services in Node.js.\nTrading & analytics: securities and options trading, plus stock data analysis and charts.\nTech: React, Node.js.',
+                            'Built web and back-office systems for brokerage trading platforms, including [E.SUN Securities smart order](https://www.esunsec.com.tw/event/smart-intro/index.html), [President Securities smart order](https://eservices.pscnet.com.tw/dm/smart-order/index.html) and [SinoPac Securities mobile trading](https://www.sinotrade.com.tw/ec/20161006/index.html).\nTrading frontend: built web apps in React, embedded in mobile apps via WebView.\nBack office: built backend services in Node.js.\nTrading & analytics: securities and options trading, plus stock data analysis and charts.\nTech: React, Node.js.',
                     },
                     {
                         title: 'Software Engineer',
@@ -154,7 +155,7 @@ const en = {
                     },
                     {
                         sectionHeader: 'Amber Network',
-                        description: 'React, React Native, Vue, Flutter',
+                        description: 'React, Flutter, Vue, native apps',
                         items: [
                             {
                                 title: 'Ubit Bitcoin wallet',
@@ -163,10 +164,10 @@ const en = {
                                     'Crypto payment wallet: send / receive, QR payments, multi-currency with exchange rates, KYC; Flutter, cross-platform (iOS / Android / web)',
                             },
                             {
-                                title: 'Gaming platform (web and app)',
+                                title: 'Crypto exchange (web and app)',
                                 // projectUrl: 'https://www.maike2020.com/wap/',
                                 description:
-                                    'Web in React, iOS / Android apps in React Native; third-party payment integration',
+                                    'Web in React, native iOS / Android apps; third-party payment integration',
                             },
                             // {
                             //     title: '博貓遊戲APP',
@@ -182,12 +183,14 @@ const en = {
                             {
                                 title: 'Teaches online learning platform',
                                 projectUrl: 'https://teaches.cc/',
-                                description: 'React',
+                                description:
+                                    'Learning platform: course listings, live-streamed classes, course crowdfunding and checkout flows; led a frontend team of 5-8 engineers; React',
                             },
                             {
                                 title: 'Teaches admin dashboard',
-                                projectUrl: 'https://teaches.cc/admin/login',
-                                description: 'React',
+                                projectUrl: 'https://teaches.cc/features',
+                                description:
+                                    'Admin dashboard: course, user and order management; designed the frontend architecture and unified components and workflows; React',
                             },
                         ],
                     },
@@ -199,46 +202,55 @@ const en = {
                                 title: 'Cofit - My Personal Dietitian',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342',
-                                description: 'React Native, released on iOS and Android',
+                                description:
+                                    'Health and nutrition coaching app: health tracking and data management, real-time messaging, photo and video community; React Native, released on iOS and Android with CodePush updates',
                             },
                             {
                                 title: 'CofitPro - For Dietitians',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576',
-                                description: 'React Native, released on iOS and Android',
+                                description:
+                                    'App for dietitians: member health records and data, real-time messaging with clients; React Native, released on iOS and Android',
                             },
                             {
                                 title: 'My Fitness Factory',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430',
-                                description: 'React Native, released on iOS and Android',
+                                description:
+                                    'Fitness and health tracking app: smart gym features plus workout and health data logging; React Native, released on iOS and Android',
                             },
                         ],
                     },
                     {
                         sectionHeader: 'Mitake Information',
-                        description: 'React, Node.js',
+                        description: 'React, Node.js | One trading system delivered to E.SUN, President, SinoPac and other brokers',
                         items: [
                             {
                                 title: 'E.SUN Securities smart order',
                                 projectUrl:
                                     'https://www.esunsec.com.tw/event/smart-intro/index.html',
-                                description: 'React (WebView)',
+                                description:
+                                    'Brokerage smart order platform: securities and options order flows, stock data analysis and charts; React embedded in the app via WebView, Node.js back office',
+                            },
+                            {
+                                title: 'President Securities smart order',
+                                projectUrl: 'https://eservices.pscnet.com.tw/dm/smart-order/index.html',
                             },
                             {
                                 title: 'SinoPac Securities mobile trading',
                                 projectUrl: 'https://www.sinotrade.com.tw/ec/20161006/index.html',
-                                description: 'React (WebView)',
                             },
                         ],
                     },
                     {
                         sectionHeader: 'QNAP Systems',
-                        description: 'Angular, Node.js',
+                        description: 'Angular, Node.js, PHP',
                         items: [
                             {
-                                title: 'QNAP solutions',
-                                projectUrl: 'https://www.qnap.com/en/solution/',
+                                title: 'QNAP NAS digital signage',
+                                projectUrl: 'https://www.qnap.com/en/news/2014/qnap-launches-free-digital-signage-app-for-turbo-nas-benefiting-small-businesses-and-personal-profile-promotion',
+                                description:
+                                    'Front end and admin console of a NAS digital signage product: signage design, content management and remote control, integrated with the NAS system; Angular, Node.js, PHP',
                             },
                         ],
                     },
@@ -261,30 +273,6 @@ const en = {
                         // authorityWebSite: 'https://sample.edu',
                         rightSide: '2008 - 2012',
                     },
-                ],
-            },
-            {
-                type: 'tag-list',
-                title: 'Skills',
-                icon: 'rocket',
-                items: [
-                    'React',
-                    'Node.js',
-                    'C# .NET',
-                    'PostgreSQL',
-                    'AWS',
-                    'TypeScript',
-                    'JavaScript',
-                    'Eleventy (11ty)',
-                    'Terraform',
-                    'Docker',
-                    'MCP',
-                    'AI Agent',
-                    'SEO/GEO',
-                    'Vue',
-                    'React Native',
-                    'Flutter',
-                    'Python',
                 ],
             },
             {

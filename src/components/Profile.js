@@ -1,6 +1,7 @@
 import React from 'react';
 
 import mc from 'classnames';
+import { QRCodeSVG } from 'qrcode.react';
 import B from '@src/bulma.module.scss';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faLinkedin, faGithub, faTwitter } from '@fortawesome/free-brands-svg-icons';
@@ -54,7 +55,7 @@ class ContactList extends React.Component {
 
 export default class Profile extends React.Component {
     render() {
-        const { name, title, contacts, image } = this.props;
+        const { name, title, contacts, image, qrUrl, qrLabel } = this.props;
         return (
             <div
                 className={mc(
@@ -85,6 +86,19 @@ export default class Profile extends React.Component {
                                     <div className={B['level-item']}>
                                         <ContactList items={contacts} />
                                     </div>
+                                    {qrUrl && (
+                                        <div className={B['level-item']}>
+                                            <a
+                                                className={Styles.qrCode}
+                                                href={qrUrl}
+                                                target="_blank"
+                                                rel="noreferrer"
+                                            >
+                                                <QRCodeSVG value={qrUrl} size={88} level="M" />
+                                                <span className={Styles.qrCodeLabel}>{qrLabel}</span>
+                                            </a>
+                                        </div>
+                                    )}
                                 </div>
                             </div>
                         </div>

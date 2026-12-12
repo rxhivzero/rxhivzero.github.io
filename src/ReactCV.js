@@ -10,6 +10,9 @@ import CommonList from '@src/components/CommonList';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faDownload, faLanguage } from '@fortawesome/free-solid-svg-icons';
 
+// The QR code always points at the published site, also in the PDF and on localhost.
+const ONLINE_CV_URL = 'https://rxhivzero.github.io/online-react-cv/';
+
 const componentMap = {
     'experiences-list': ExperiencesList,
     text: Section,
@@ -48,7 +51,11 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
                 </div>
             </div>
             <div className={Styles.cvContainer}>
-                <Profile {...personalData} />
+                <Profile
+                    {...personalData}
+                    qrUrl={`${ONLINE_CV_URL}?hl=${pdfLang}`}
+                    qrLabel={t('scanQr')}
+                />
                 {sections.map((sectionDetails, index) => {
                     const { type } = sectionDetails;
                     const Comp = componentMap[type] || Section;
