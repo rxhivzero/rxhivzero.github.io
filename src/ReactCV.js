@@ -16,7 +16,7 @@ const LANGUAGES = [
 ];
 
 // The QR code always points at the published site, also in the PDF and on localhost.
-const ONLINE_CV_URL = 'https://rxhivzero.github.io/online-react-cv/';
+const ONLINE_CV_URL = 'https://rxhivzero.github.io/';
 
 const componentMap = {
     'experiences-list': ExperiencesList,
