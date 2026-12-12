@@ -22,7 +22,7 @@ const en = {
                 type: 'text',
                 title: 'Summary',
                 content:
-                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nMy recent work focuses on AI agent automation, SEO/GEO optimization and website security.',
+                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nRecent focus: AI agent automation, SEO/GEO optimization and website security.\nKey achievement: at VicOne, led the migration of a ~1,200-page trilingual corporate website from ASP.NET to an in-house CMS and static site, and built an MCP server so AI agents can operate the CMS directly.',
                 icon: 'usertie',
             },
             {
@@ -48,7 +48,7 @@ const en = {
                             'MCP',
                         ],
                         description:
-                            "Full stack development and operation of the [VicOne corporate website](https://vicone.com/) and the [LAB R7 website](https://lab-r7.vicone.com/) for VicOne, a Trend Micro subsidiary. Led the migration from the legacy ASP.NET / SQL Server site to an in-house CMS and static site architecture, and contributed to the [automotive & Physical AI cloud security platform](https://vicone.com/products/xnexus/).\nIn-house multilingual CMS: built with React, Node.js / Express and PostgreSQL; supports English, Chinese and Japanese and manages articles, tags, authors, partners, resources and 301 redirects, with one back office serving both VicOne and LAB R7.\nClaude Skills & AI agents: built an MCP server for the CMS (10+ tools) and Claude Skills such as /seo-skill, /geo-skill and /publish-article-skill, so AI agents can operate the back office through MCP.\nAI-assisted publishing: paste an external article URL and an AI agent scrapes the content, drafts the title, summary and hero image, maps tags and authors, and creates the article, then a one-click build deploys it.\nAutomated SEO & GEO monitoring: pre-save SEO/GEO checks on every article; AI generates llms.txt and JSON-LD structured data from site content; a site-audit tool scans sitemap coverage, orphan pages, broken links and redirect chains.\nStatic site & automated publishing: Eleventy generates a ~1,200-page trilingual site; a one-click build in the back office runs EventBridge → Lambda → an EKS build job and deploys to S3 / Amplify.\nBuild performance: cut full builds from 180s to 30s, shrank the Docker image npm layer from 352 MB to about 30 MB.\nCI/CD: built GitHub Actions CI/CD for the new website (CMS and static site) to automate builds, Docker image packaging and deployment, consolidating CI jobs to cut queue time; also brought GitHub Actions automated deployment to the legacy ASP.NET (C#) site.\nWebsite security: fixed vulnerabilities found by vulnerability scans, remediated web weaknesses such as XSS and injection, and configured protections such as WAF and CSP.\nWebsite migration: planned a three-phase migration (content → core pages → full site) from SQL Server to PostgreSQL, writing the data migration scripts in Python and coordinating engineering, marketing and localization teams.\nxNexus automotive security platform: contributed to the frontend of [xNexus](https://vicone.com/products/xnexus/), VicOne's vehicle security operations center (VSOC) platform that helps automakers monitor security events across connected fleets and detect, investigate and respond to anomalies; built with React, TypeScript and an Nx monorepo, including multilingual UI work.\nAlso: developed internal CLI tools in Go; built the [Robotic Hacking Community website](https://robotichackingcommunity.com/) and its [Physical AI vulnerability database](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html).\nTech: React, TypeScript, Eleventy, Node.js, C# ASP.NET, PostgreSQL, AWS (EKS, Lambda, EventBridge, S3, Amplify), Terraform, Helm, Docker, GitHub Actions, MCP, Claude Code, Python, Go.",
+                            "Full stack development and operation of the [VicOne corporate website](https://vicone.com/) and the [LAB R7 website](https://lab-r7.vicone.com/) for VicOne, a Trend Micro subsidiary. Led the migration from the legacy ASP.NET / SQL Server site to an in-house CMS and static site architecture, and contributed to the [automotive & Physical AI cloud security platform](https://vicone.com/products/xnexus/).\nAI agents & automated publishing: built an MCP server for the CMS (10+ tools) and Claude Skills such as /seo-skill, /geo-skill and /publish-article-skill, so AI agents can operate the back office through MCP; paste an external article URL and an AI agent scrapes the content, drafts the title, summary and hero image, maps tags and authors, and creates the article.\nSEO & GEO automation: pre-save SEO/GEO checks on every article; AI generates llms.txt and JSON-LD structured data from site content; a site-audit tool scans sitemap coverage, orphan pages, broken links and redirect chains.\nWebsite migration & in-house CMS: planned a three-phase migration (content → core pages → full site) from SQL Server to PostgreSQL with Python migration scripts, coordinating engineering, marketing and localization teams; built a multilingual CMS (English, Chinese, Japanese) with React, Node.js / Express and PostgreSQL that manages articles, tags, authors, partners, resources and 301 redirects, with one back office serving both VicOne and LAB R7.\nStatic site, CI/CD & performance: Eleventy generates a ~1,200-page trilingual site; a one-click build in the back office runs EventBridge → Lambda → an EKS build job and deploys to S3 / Amplify; built GitHub Actions CI/CD for the new site and the legacy ASP.NET (C#) site; cut full builds from 180s to 30s and shrank the Docker image npm layer from 352 MB to about 30 MB.\nWebsite security: fixed vulnerabilities found by vulnerability scans, remediated web weaknesses such as XSS and injection, and configured protections such as WAF and CSP.\nOther projects: contributed to the frontend of [xNexus](https://vicone.com/products/xnexus/), VicOne's vehicle security operations center (VSOC) platform that helps automakers monitor security events across connected fleets and detect, investigate and respond to anomalies (React, TypeScript, Nx monorepo, multilingual UI); built the [Robotic Hacking Community website](https://robotichackingcommunity.com/) and its [Physical AI vulnerability database](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html).\nTech: React, TypeScript, Eleventy, Node.js, C# ASP.NET, PostgreSQL, AWS (EKS, Lambda, EventBridge, S3, Amplify), Terraform, Helm, Docker, GitHub Actions, MCP, Claude Code, Python.",
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -78,7 +78,7 @@ const en = {
                         datesBetween: '2018.03 - 2020.03',
                         descriptionTags: ['React', 'React Native'],
                         description:
-                            'Built the apps and web for a health and nutrition coaching platform, including [Cofit](https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342), [CofitPro](https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576) (for dietitians), [My Fitness Factory](https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430) and a [social commerce app](https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602).\nMobile apps: built iOS / Android apps in React Native and owned App Store and Google Play releases and CodePush updates.\nWeb: built web apps in React.\nHealth & community: health tracking and data management, real-time messaging, and a photo and video community.\nCommerce & payments: built e-commerce features and integrated WeChat Pay and ECPay, including payment error handling.\nTech: React, React Native.',
+                            'Built the apps and web for a health and nutrition coaching platform, including [Cofit](https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342), [CofitPro](https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576) (for dietitians) and [My Fitness Factory](https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430).\nMobile apps: built iOS / Android apps in React Native and owned App Store and Google Play releases and CodePush updates.\nWeb: built web apps in React.\nHealth & community: health tracking and data management, real-time messaging, and a photo and video community.\nCommerce & payments: built e-commerce features and integrated WeChat Pay and ECPay, including payment error handling.\nTech: React, React Native.',
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -115,7 +115,7 @@ const en = {
             {
                 type: 'projects-list',
                 title: 'Projects',
-                description: 'Live projects',
+                description: 'Public-facing websites and apps',
                 icon: 'tasks',
                 groups: [
                     {
@@ -213,12 +213,6 @@ const en = {
                                     'https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430',
                                 description: 'React Native, released on iOS and Android',
                             },
-                            {
-                                title: 'Social commerce app',
-                                projectUrl:
-                                    'https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602',
-                                description: 'React Native, released on iOS and Android',
-                            },
                         ],
                     },
                     {
@@ -291,7 +285,6 @@ const en = {
                     'React Native',
                     'Flutter',
                     'Python',
-                    'Go',
                 ],
             },
             {
@@ -301,13 +294,10 @@ const en = {
                 items: [
                     {
                         authority:
-                            '15th Innovative Information Service Competition for Colleges (2010), Public Service Innovation category',
-                        authorityMeta: '1st place',
-                    },
-                    {
-                        authority:
-                            '15th Innovative Information Service Competition for Colleges (2010), Information Application category',
-                        authorityMeta: '3rd place',
+                            '2014 International Conference on Enterprise Architecture and Information Technology',
+                        authorityMeta:
+                            'Paper presented and published in the proceedings: Integrating the MVC Pattern with an SBC Software Architecture',
+                        authorityWebSite: 'https://www.aea-taiwan.org/SEAIT2014/papers/AF01-01.pdf',
                     },
                     {
                         authority: 'App Star developer competition',
@@ -315,12 +305,10 @@ const en = {
                         authorityWebSite: 'https://www.youtube.com/watch?v=MsLMZ4-cP_Q',
                     },
                     {
-                        authority: 'Business Next (數位時代) magazine, January 2011',
+                        authority:
+                            'TV news coverage: Phoenix TV (Hong Kong), CTS, CTi, EBC and others',
                         authorityMeta: 'Featured project',
-                    },
-                    {
-                        authority: 'TV news coverage: CTS, Phoenix TV, CTi, EBC and others',
-                        authorityMeta: 'Featured project',
+                        authorityWebSite: 'https://www.youtube.com/watch?v=o4DHezCmEHM',
                     },
                     {
                         authority: 'Microsoft Imagine Cup 2011, Windows Phone 7 Design',
@@ -331,25 +319,18 @@ const en = {
                         authorityMeta: 'Taiwan finalist',
                     },
                     {
+                        authority: 'Business Next (數位時代) magazine, January 2011',
+                        authorityMeta: 'Featured project',
+                    },
+                    {
                         authority:
-                            '2014 International Conference on Enterprise Architecture and Information Technology',
-                        authorityMeta:
-                            'Paper: Integrating the MVC Pattern with an SBC Software Architecture',
-                    },
-                ],
-            },
-            {
-                type: 'common-list',
-                title: 'Languages',
-                icon: 'language',
-                items: [
-                    {
-                        authority: 'Mandarin Chinese',
-                        authorityMeta: 'Native',
+                            '15th Innovative Information Service Competition for Colleges (2010), Public Service Innovation category',
+                        authorityMeta: '1st place',
                     },
                     {
-                        authority: 'English',
-                        authorityMeta: 'Intermediate',
+                        authority:
+                            '15th Innovative Information Service Competition for Colleges (2010), Information Application category',
+                        authorityMeta: '3rd place',
                     },
                 ],
             },

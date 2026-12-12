@@ -3,6 +3,7 @@ import mergeClassNames from 'classnames';
 import BulmaCSS from '@src/bulma.module.scss';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import Styles from '@src/ReactCV.module.scss';
+import Description from './Description';
 import {
     faBook,
     faGraduationCap,
@@ -65,7 +66,13 @@ export default class Section extends React.Component {
                         {this.props.content && (
                             <div className={mergeClassNames(Styles.sectionContent)}>
                                 {typeof this.props.content === 'string' ? (
-                                    <p>{this.props.content}</p>
+                                    this.props.content.includes('\n') ? (
+                                        <div className={BulmaCSS.content}>
+                                            <Description text={this.props.content} />
+                                        </div>
+                                    ) : (
+                                        <p>{this.props.content}</p>
+                                    )
                                 ) : (
                                     this.props.content
                                 )}

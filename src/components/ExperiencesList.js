@@ -14,6 +14,6 @@ export default class ExperiencesList extends React.Component {
             };
         });
 
-        return <CommonList {...this.props} items={convertedItems} />;
+        return <CommonList {...this.props} items={convertedItems} companyFirst />;
     }
 }

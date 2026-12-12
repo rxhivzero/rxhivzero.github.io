@@ -22,7 +22,7 @@ const tw = {
                 type: 'text',
                 title: '個人簡介',
                 content:
-                    '資深全端工程師，具 12 年以上 Web 與 App 開發經驗。\n主力技術為 React、Node.js、PostgreSQL、AWS，也熟悉 Vue、React Native、Flutter。\n近期工作專注於 AI Agent 自動化架構、SEO/GEO 最佳化與網站資安。',
+                    '資深全端工程師，具 12 年以上 Web 與 App 開發經驗。\n主力技術：React、Node.js、PostgreSQL、AWS，也熟悉 Vue、React Native、Flutter。\n近期專注：AI Agent 自動化架構、SEO/GEO 最佳化與網站資安。\n代表成果：在 VicOne 主導約 1,200 頁三語系官網從 ASP.NET 遷移至自建 CMS 與靜態網站，並建置 MCP Server，讓 AI Agent 能直接操作 CMS。',
                 icon: 'usertie',
             },
             {
@@ -48,11 +48,11 @@ const tw = {
                             'MCP',
                         ],
                         description:
-                            '負責趨勢科技子公司 [VicOne 官方網站](https://vicone.com/)與 [LAB R7 網站](https://lab-r7.vicone.com/)的全端開發與維運，主導舊站（ASP.NET／SQL Server）遷移至自建 CMS＋靜態網站的新架構，並參與[汽車與 Physical AI 雲端資安平台](https://vicone.com/products/xnexus/)開發。\n自建多語系 CMS：以 React、Node.js／Express、PostgreSQL 開發，支援英、中、日三語系，管理文章、標籤、作者、合作夥伴、資源與 301 轉址，VicOne 與 LAB R7 兩站共用同一後台。\nClaude Skill 與 AI Agent 整合：為 CMS 建置 MCP Server（十餘個工具），並開發 /seo-skill、/geo-skill、/publish-article-skill 等 Claude Skill，讓 AI Agent 透過 MCP 直接操作後台。\nAI 自動發佈：貼上外部文章網址，AI Agent 自動抓取內容、整理標題摘要與主圖、對應標籤與作者並建立文章，再一鍵建置部署上線。\nAI 自動監控 SEO 與 GEO：文章存檔前自動做 SEO／GEO 檢查；AI 依網站內容產生 llms.txt 與 JSON-LD 結構化資料；site-audit 稽核工具自動掃描 sitemap 收錄、孤立頁面、失效連結與轉址鏈。\n靜態網站與自動發佈：以 Eleventy 產生約 1,200 頁的三語系網站，後台一鍵觸發 EventBridge → Lambda → EKS 建置工作，部署至 S3／Amplify。\n建置效能最佳化：完整建置從 180 秒縮短至 30 秒，Docker image 的 npm 層從 352MB 縮小到約 30MB。\nCI/CD：以 GitHub Actions 為新官網（CMS 與靜態網站）建立 CI/CD，自動化建置、Docker image 打包與部署，並整併 CI 工作減少排隊時間；ASP.NET（C#）舊官網也同樣導入 GitHub Actions 自動部署。\n網站資安：修補弱點掃描發現的漏洞，處理 XSS、注入等網站弱點，並設定 WAF、CSP 等防護。\n網站遷移：規劃三階段遷移（內容 → 核心頁面 → 全站），以 Python 撰寫資料遷移腳本，將資料從 SQL Server 搬遷至 PostgreSQL，協調工程、行銷與在地化團隊。\n汽車資安平台 xNexus：參與 VicOne 車輛資安維運中心（VSOC）平台 [xNexus](https://vicone.com/products/xnexus/) 的前端開發，平台協助車廠監控聯網車隊的資安事件，進行異常偵測、調查與回應；以 React、TypeScript、Nx monorepo 開發，並負責多語系介面調整。\n其他：以 Go 開發內部 CLI 工具；開發 [Robotic Hacking Community 網站](https://robotichackingcommunity.com/)與 [Physical AI 漏洞資料庫](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html)。\n技術：React、TypeScript、Eleventy、Node.js、C# ASP.NET、PostgreSQL、AWS（EKS、Lambda、EventBridge、S3、Amplify）、Terraform、Helm、Docker、GitHub Actions、MCP、Claude Code、Python、Go。',
+                            '負責趨勢科技子公司 [VicOne 官方網站](https://vicone.com/)與 [LAB R7 網站](https://lab-r7.vicone.com/)的全端開發與維運，主導舊站（ASP.NET／SQL Server）遷移至自建 CMS＋靜態網站的新架構，並參與[汽車與 Physical AI 雲端資安平台](https://vicone.com/products/xnexus/)開發。\nAI Agent 與自動發佈：為 CMS 建置 MCP Server（十餘個工具），並開發 /seo-skill、/geo-skill、/publish-article-skill 等 Claude Skill，讓 AI Agent 透過 MCP 直接操作後台；貼上外部文章網址，AI Agent 即自動抓取內容、整理標題摘要與主圖、對應標籤與作者並建立文章。\nSEO 與 GEO 自動化：文章存檔前自動做 SEO／GEO 檢查；AI 依網站內容產生 llms.txt 與 JSON-LD 結構化資料；site-audit 稽核工具自動掃描 sitemap 收錄、孤立頁面、失效連結與轉址鏈。\n網站遷移與自建 CMS：規劃三階段遷移（內容 → 核心頁面 → 全站），以 Python 撰寫遷移腳本將資料從 SQL Server 搬遷至 PostgreSQL，協調工程、行銷與在地化團隊；以 React、Node.js／Express、PostgreSQL 開發英、中、日三語系 CMS，管理文章、標籤、作者、合作夥伴、資源與 301 轉址，VicOne 與 LAB R7 兩站共用同一後台。\n靜態網站、CI/CD 與效能：以 Eleventy 產生約 1,200 頁的三語系網站，後台一鍵觸發 EventBridge → Lambda → EKS 建置工作並部署至 S3／Amplify；以 GitHub Actions 為新官網與 ASP.NET（C#）舊官網建立 CI/CD；完整建置從 180 秒縮短至 30 秒，Docker image 的 npm 層從 352MB 縮小到約 30MB。\n網站資安：修補弱點掃描發現的漏洞，處理 XSS、注入等網站弱點，並設定 WAF、CSP 等防護。\n其他專案：參與 VicOne 車輛資安維運中心（VSOC）平台 [xNexus](https://vicone.com/products/xnexus/) 的前端開發，協助車廠監控聯網車隊的資安事件並進行異常偵測、調查與回應（React、TypeScript、Nx monorepo、多語系介面）；開發 [Robotic Hacking Community 網站](https://robotichackingcommunity.com/)與 [Physical AI 漏洞資料庫](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html)。\n技術：React、TypeScript、Eleventy、Node.js、C# ASP.NET、PostgreSQL、AWS（EKS、Lambda、EventBridge、S3、Amplify）、Terraform、Helm、Docker、GitHub Actions、MCP、Claude Code、Python。',
                     },
                     {
                         title: '資深前端工程師',
-                        company: '安璞資訊 Amber NetWork',
+                        company: '安璞資訊 Amber Network',
                         companyWebSite: '',
                         companyMeta: '',
                         datesBetween: '2021.02 - 2024.11',
@@ -78,7 +78,7 @@ const tw = {
                         datesBetween: '2018.03 - 2020.03',
                         descriptionTags: ['React', 'React Native'],
                         description:
-                            '開發健康管理與營養諮詢平台的 App 與 Web，產品包含 [Cofit 我的專屬營養師](https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342)、[CofitPro 營養師專用版](https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576)、[我的健身工廠](https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430)與[社交電商 App](https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602)。\n行動 App：以 React Native 開發 iOS／Android 雙平台 App，負責 App Store 與 Google Play 上架及 CodePush 熱更新。\nWeb：以 React 開發 Web 應用。\n健康與社群功能：健康紀錄與數據管理、即時訊息、照片與影片社群。\n電商與金流：開發電商功能，串接微信支付與綠界金流並處理付款錯誤。\n技術：React、React Native。',
+                            '開發健康管理與營養諮詢平台的 App 與 Web，產品包含 [Cofit 我的專屬營養師](https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342)、[CofitPro 營養師專用版](https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576)與[我的健身工廠](https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430)。\n行動 App：以 React Native 開發 iOS／Android 雙平台 App，負責 App Store 與 Google Play 上架及 CodePush 熱更新。\nWeb：以 React 開發 Web 應用。\n健康與社群功能：健康紀錄與數據管理、即時訊息、照片與影片社群。\n電商與金流：開發電商功能，串接微信支付與綠界金流並處理付款錯誤。\n技術：React、React Native。',
                     },
                     {
                         title: '資深前端工程師',
@@ -115,7 +115,7 @@ const tw = {
             {
                 type: 'projects-list',
                 title: '專案經歷',
-                description: '已上線專案',
+                description: '對外公開的網站與 App 專案',
                 icon: 'tasks',
                 groups: [
                     {
@@ -206,12 +206,6 @@ const tw = {
                                     'https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430',
                                 description: 'React Native 開發，iOS／Android 雙平台上架',
                             },
-                            {
-                                title: '社交電商App',
-                                projectUrl:
-                                    'https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602',
-                                description: 'React Native 開發，iOS／Android 雙平台上架',
-                            },
                         ],
                     },
                     {
@@ -284,7 +278,6 @@ const tw = {
                     'React Native',
                     'Flutter',
                     'Python',
-                    'Go',
                 ],
             },
             {
@@ -293,12 +286,10 @@ const tw = {
                 icon: 'comments',
                 items: [
                     {
-                        authority: '2010 第 15 屆大專院校資訊服務創新競賽：公共服務應用創新組',
-                        authorityMeta: '第一名',
-                    },
-                    {
-                        authority: '2010 第 15 屆大專院校資訊服務創新競賽：資訊應用組',
-                        authorityMeta: '第三名',
+                        authority: '2014企業架構與資訊科技國際研討會',
+                        authorityMeta:
+                            '發表論文（收錄於大會論文集）：使用 SBC 軟體架構整合 MVC 模式之研究',
+                        authorityWebSite: 'https://www.aea-taiwan.org/SEAIT2014/papers/AF01-01.pdf',
                     },
                     {
                         authority: 'App Star 高手爭霸戰',
@@ -306,12 +297,9 @@ const tw = {
                         authorityWebSite: 'https://www.youtube.com/watch?v=MsLMZ4-cP_Q',
                     },
                     {
-                        authority: '《數位時代》2011 年 1 月號',
+                        authority: '香港鳳凰衛視、華視、中天、東森等電視新聞採訪',
                         authorityMeta: '作品獲報導',
-                    },
-                    {
-                        authority: '華視、鳳凰衛視、中天、東森等電視新聞採訪',
-                        authorityMeta: '作品獲報導',
+                        authorityWebSite: 'https://www.youtube.com/watch?v=o4DHezCmEHM',
                     },
                     {
                         authority: '2011 微軟潛能創意盃 Imagine Cup：Windows Phone 7 設計組',
@@ -322,23 +310,16 @@ const tw = {
                         authorityMeta: '入圍台灣區決賽',
                     },
                     {
-                        authority: '2014企業架構與資訊科技國際研討會',
-                        authorityMeta: '發表論文：使用 SBC 軟體架構整合 MVC 模式之研究',
-                    },
-                ],
-            },
-            {
-                type: 'common-list',
-                title: '語言能力',
-                icon: 'language',
-                items: [
-                    {
-                        authority: '中文',
-                        authorityMeta: '母語',
+                        authority: '《數位時代》2011 年 1 月號',
+                        authorityMeta: '作品獲報導',
                     },
                     {
-                        authority: '英文',
-                        authorityMeta: '中等',
+                        authority: '2010 第 15 屆大專院校資訊服務創新競賽：公共服務應用創新組',
+                        authorityMeta: '第一名',
+                    },
+                    {
+                        authority: '2010 第 15 屆大專院校資訊服務創新競賽：資訊應用組',
+                        authorityMeta: '第三名',
                     },
                 ],
             },

@@ -134,6 +134,12 @@ hr {
     margin-bottom: 0.4rem !important;
 }
 
+.descriptionGroupHeading {
+    font-weight: 600;
+    color: hsl(0, 0%, 21%);
+    margin: 0.6rem 0 0.2rem !important;
+}
+
 .descriptionList {
     margin-top: 0 !important;
     margin-left: 1.25em !important;
@@ -252,7 +258,8 @@ hr {
     .sectionTitle,
     .sectionTitle + hr,
     .sectionContent,
-    .descriptionSummary {
+    .descriptionSummary,
+    .descriptionGroupHeading {
         break-after: avoid;
     }
 
