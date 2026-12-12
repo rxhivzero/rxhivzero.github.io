@@ -22,7 +22,7 @@ const en = {
                 type: 'text',
                 title: 'Summary',
                 content:
-                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nRecent focus: AI agent automation, SEO/GEO optimization and website security.\nKey achievement: at VicOne, led the migration of a ~1,200-page trilingual corporate website from ASP.NET to an in-house CMS and static site, and built an MCP server so AI agents can operate the CMS directly.',
+                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nRecent focus: AI agent automation, SEO/GEO optimization and website security.\nRecent achievement: at VicOne, led the migration of a ~1,200-page trilingual corporate website from ASP.NET to an in-house CMS and static site, and built an MCP server so AI agents can operate the CMS directly.',
                 icon: 'usertie',
             },
             {
