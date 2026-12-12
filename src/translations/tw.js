@@ -109,7 +109,7 @@ const tw = {
                         datesBetween: '2014.10 - 2015.05',
                         descriptionTags: ['Angular', 'Node.js'],
                         description:
-                            '開發 [NAS 數位看板產品 Signage Station](https://www.qnap.com/zh-tw/news/2014/qnap-launches-free-digital-signage-app-for-turbo-nas-benefiting-small-businesses-and-personal-profile-promotion)的前台與管理後台，負責看板設計、內容管理與遠端控制功能。\n前端：以 Angular 開發看板前台與管理後台。\n後端：以 Node.js、PHP 開發後端服務。\n系統整合：與 NAS 設備系統整合，支援遠端控制看板內容。\n技術：Angular、Node.js、PHP。',
+                            '開發 [NAS 數位看板產品 Signage Station](https://www.qnap.com/zh-tw/news/2014/%E5%A8%81%E8%81%AF%E9%80%9A%E7%A7%91%E6%8A%80%E6%8E%A8%E5%87%BA%E5%85%A8%E6%96%B0-signage-station-%E5%BB%A3%E5%91%8A%E5%B7%A5%E4%BD%9C%E7%AB%99-%E5%A2%9E%E6%B7%BB-turbo-nas-%E5%8B%95%E6%85%8B%E5%BB%A3%E5%91%8A%E6%87%89%E7%94%A8)的前台與管理後台，負責看板設計、內容管理與遠端控制功能。\n前端：以 Angular 開發看板前台與管理後台。\n後端：以 Node.js、PHP 開發後端服務。\n系統整合：與 NAS 設備系統整合，支援遠端控制看板內容。\n技術：Angular、Node.js、PHP。',
                     },
                 ],
             },
