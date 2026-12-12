@@ -152,7 +152,7 @@ const tw = {
                         ],
                     },
                     {
-                        sectionHeader: '安璞資訊 Amber NetWork',
+                        sectionHeader: '安璞資訊 Amber Network',
                         description: 'React、React Native、Vue、Flutter',
                         items: [
                             {
