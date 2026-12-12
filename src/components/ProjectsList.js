@@ -35,7 +35,7 @@ export default class ProjectsList extends React.Component {
                                         <h5
                                             className={mergeClassNames(
                                                 BulmaCSS.title,
-                                                Styles.companyTitle,
+                                                Styles.projectGroupTitle,
                                                 BulmaCSS['is-size-5'],
                                             )}
                                         >

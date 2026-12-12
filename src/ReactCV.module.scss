@@ -109,9 +109,15 @@
 }
 
 .companyTitle {
-    /* inline-block so the gap below the heading applies while a following meta stays on the same line */
+    /* inline-block so the gap below the heading applies while a following meta stays on the same line;
+       margins are pinned because Bulma's .subtitle:not(:last-child) would add 1.5rem below */
     display: inline-block;
-    margin-top: 0.4rem;
+    margin-top: 0.6rem !important;
+    margin-bottom: 0.6rem !important;
+}
+
+.projectGroupTitle {
+    display: inline;
 }
 
 .companyMeta,
