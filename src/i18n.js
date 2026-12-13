@@ -3,12 +3,23 @@ import { initReactI18next } from 'react-i18next';
 import en from './translations/en';
 import tw from './translations/tw';
 
-// 語言優先順序：?hl= 參數 > /en/ 路徑（英文版入口，見 scripts/build-en.js）> 瀏覽器語言
-const urlParams = new URLSearchParams(window.location.search);
-const browserLang = navigator.language;
-const isEnPath = /\/en\/?$/.test(window.location.pathname);
-const defaultLang =
-    urlParams.get('hl') || (isEnPath ? 'en' : browserLang.startsWith('zh') ? 'zh-TW' : 'en');
+// 語言由網址決定：根目錄是中文，/en/ 是英文（英文入口見 scripts/build-en.js）。
+// 舊連結的 ?hl=en / ?hl=zh-TW（例如舊 PDF 上的 QR code、build-pdf.js）仍然有效，並會把網址換成對應路徑。
+const LANGS = ['zh-TW', 'en'];
+const { pathname, search } = window.location;
+const sitePath = pathname.replace(/en\/?$/, '');
+
+export const pathForLang = (lang) => (lang === 'en' ? `${sitePath}en/` : sitePath);
+
+const urlParams = new URLSearchParams(search);
+const legacyLang = urlParams.get('hl');
+const defaultLang = LANGS.includes(legacyLang) ? legacyLang : /\/en\/?$/.test(pathname) ? 'en' : 'zh-TW';
+
+if (legacyLang !== null) {
+    urlParams.delete('hl');
+    const query = urlParams.toString();
+    window.history.replaceState({}, '', `${pathForLang(defaultLang)}${query ? `?${query}` : ''}`);
+}
 
 const i18nConfig = {
     fallbackLng: 'en',

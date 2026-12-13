@@ -9,6 +9,7 @@ import TagsList from '@src/components/TagsList';
 import CommonList from '@src/components/CommonList';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faDownload } from '@fortawesome/free-solid-svg-icons';
+import { pathForLang } from '@src/i18n';
 
 const LANGUAGES = [
     { code: 'zh-TW', label: '中文' },
@@ -35,17 +36,8 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
         if (newLang === pdfLang) return;
         i18n.changeLanguage(newLang);
 
-        // 英文版放在 /en/（有自己的分享預覽），中文版在根目錄並以 ?hl=zh-TW 固定語言
-        const root = window.location.pathname.replace(/en\/?$/, '');
-        const urlParams = new URLSearchParams(window.location.search);
-        if (newLang === 'en') {
-            urlParams.delete('hl');
-        } else {
-            urlParams.set('hl', newLang);
-        }
-        const query = urlParams.toString();
-        const path = newLang === 'en' ? `${root}en/` : root;
-        window.history.replaceState({}, '', query ? `${path}?${query}` : path);
+        // 中文在根目錄、英文在 /en/（各有自己的分享預覽）
+        window.history.replaceState({}, '', `${pathForLang(newLang)}${window.location.search}`);
     };
 
     return (
@@ -76,7 +68,7 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
             <div className={Styles.cvContainer}>
                 <Profile
                     {...personalData}
-                    qrUrl={pdfLang === 'en' ? `${ONLINE_CV_URL}en/` : `${ONLINE_CV_URL}?hl=${pdfLang}`}
+                    qrUrl={pdfLang === 'en' ? `${ONLINE_CV_URL}en/` : ONLINE_CV_URL}
                     qrLabel={t('scanQr')}
                 />
                 {sections.map((sectionDetails, index) => {
