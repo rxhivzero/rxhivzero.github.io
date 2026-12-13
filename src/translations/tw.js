@@ -23,7 +23,7 @@ const tw = {
                 type: 'text',
                 title: '個人簡介',
                 content:
-                    '資深全端工程師，具 12 年以上 Web 與 App 開發經驗。\n主力技術：React、Node.js、PostgreSQL、AWS，也熟悉 Vue、React Native、Flutter。\n近期專注：AI Agent 自動化架構、SEO/GEO 最佳化與網站資安。\n近期成果：在 VicOne 主導約 1,200 頁三語系官網從 ASP.NET 遷移至自建 CMS 與靜態網站，並建置 MCP Server，讓 AI Agent 能直接操作 CMS。',
+                    '資深全端工程師，12 年以上 Web 與 App 開發經驗。\n擅長 React、Node.js、PostgreSQL、AWS，也熟悉 Vue、React Native、Flutter。\n做過券商下單系統、比特幣錢包與虛擬貨幣交易所，也帶過 5~8 人的前端團隊。\n近期工作專注於 AI Agent 自動化架構、SEO/GEO 最佳化與網站資安。',
                 icon: 'usertie',
             },
             {
