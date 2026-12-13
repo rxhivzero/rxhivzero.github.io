@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- 社群分享圖（og:image）範本，依網址 #zh-TW 或 #en 切換文字。重新產生：npm run og-image，輸出 public/og-image-zh-TW.png 與 public/og-image-en.png（1200×630） -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Segoe UI', Roboto, sans-serif;
+        background: #f5f5f5;
+        color: #363636;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .card {
+        width: 1104px;
+        height: 534px;
+        background: #fff;
+        border-radius: 24px;
+        border-top: 12px solid #2c3e6b;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+        display: flex;
+        align-items: center;
+        gap: 64px;
+        padding: 0 80px;
+    }
+    .photo {
+        flex: none;
+        width: 240px;
+        height: 240px;
+        border-radius: 50%;
+        border: 6px solid #2c3e6b;
+        object-fit: cover;
+    }
+    .name { font-size: 64px; font-weight: 700; letter-spacing: -0.5px; }
+    .title { font-size: 38px; font-weight: 600; color: #485fc7; margin-top: 8px; }
+    .lines { margin-top: 32px; font-size: 26px; line-height: 1.6; color: #4a4a4a; }
+    .url { margin-top: 32px; font-size: 24px; font-weight: 600; color: #485fc7; }
+</style>
+</head>
+<body>
+    <div class="card">
+        <img class="photo" src="../src/image.png" alt="" />
+        <div>
+            <div class="name">施凱中 Kai Shih</div>
+            <div class="title" id="title"></div>
+            <div class="lines" id="lines"></div>
+            <div class="url" id="url"></div>
+        </div>
+    </div>
+    <script>
+        const TEXT = {
+            "zh-TW": {
+                title: "資深全端工程師",
+                lines: ["12 年以上經驗 · React · Node.js · PostgreSQL · AWS", "AI Agent 自動化 · SEO / GEO · 網站資安"],
+                url: "rxhivzero.github.io",
+            },
+            en: {
+                title: "Senior Full Stack Engineer",
+                lines: ["12+ years · React · Node.js · PostgreSQL · AWS", "AI agent automation · SEO / GEO · Web security"],
+                url: "rxhivzero.github.io/en/",
+            },
+        };
+        const lang = location.hash.slice(1) === "en" ? "en" : "zh-TW";
+        const t = TEXT[lang];
+        document.documentElement.lang = lang === "en" ? "en" : "zh-Hant-TW";
+        document.getElementById("title").textContent = t.title;
+        document.getElementById("lines").innerHTML = t.lines.join("<br />");
+        document.getElementById("url").textContent = t.url;
+    </script>
+</body>
+</html>

@@ -62,7 +62,7 @@ export default class Profile extends React.Component {
                     B.container,
                     B.box,
                     B.hero,
-                    B['is-primary'],
+                    B['is-link'],
                     B['is-paddingless'],
                     B['is-marginless'],
                 )}

@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant-TW">
 
 <head>
   <meta charset="utf-8" />
   <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#000000" />
-  <meta name="description" content="Kai CV" />
   <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
   <!--
       manifest.json provides metadata used when your web app is installed on a
@@ -22,7 +21,27 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-  <title>Kai CV</title>
+  <!-- 標題、描述與社群分享預覽（LinkedIn、Facebook、LINE、Slack 等），這裡是中文版。
+       英文版由 scripts/build-en.js 在建置時替換 <title> 到 twitter:card 這整段，輸出到 docs/en/index.html，
+       所以這段請保持以 <title> 開頭、twitter:card 結尾。
+       爬蟲不執行 JS，所以中英文要靠不同網址（/ 與 /en/）提供不同的 og 標籤；og:image 必須是絕對網址。 -->
+  <title>施凱中 Kai Shih｜資深全端工程師</title>
+  <meta name="description" content="資深全端工程師，具 12 年以上 Web 與 App 開發經驗。主力 React、Node.js、PostgreSQL、AWS；近期專注 AI Agent 自動化、SEO/GEO 與網站資安。" />
+  <link rel="alternate" hreflang="zh-Hant-TW" href="https://rxhivzero.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://rxhivzero.github.io/en/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="施凱中 Kai Shih" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:url" content="https://rxhivzero.github.io/" />
+  <meta property="og:title" content="施凱中 Kai Shih｜資深全端工程師" />
+  <meta property="og:description" content="資深全端工程師，具 12 年以上 Web 與 App 開發經驗。主力 React、Node.js、PostgreSQL、AWS；近期專注 AI Agent 自動化、SEO/GEO 與網站資安。" />
+  <meta property="og:image" content="https://rxhivzero.github.io/og-image-zh-TW.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="施凱中 Kai Shih，資深全端工程師" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- Umami 訪客統計：只在正式網域記錄，localhost 與 PDF 產生時不計 -->
   <script defer src="https://cloud.umami.is/script.js"
     data-website-id="c2818061-8fb6-4da9-af81-e3779190ec7a"

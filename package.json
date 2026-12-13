@@ -24,10 +24,11 @@
     },
     "scripts": {
         "start": "craco start",
-        "build": "craco build && node scripts/build-pdf.js",
+        "build": "craco build && node scripts/build-en.js && node scripts/build-pdf.js",
         "test": "craco test",
         "build-push": "npm run build && git add . && git commit -m \"build\" && git push",
-        "pdf": "node scripts/build-pdf.js"
+        "pdf": "node scripts/build-pdf.js",
+        "og-image": "node scripts/build-og-image.js"
     },
     "browserslist": {
         "production": [

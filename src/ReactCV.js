@@ -35,9 +35,17 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
         if (newLang === pdfLang) return;
         i18n.changeLanguage(newLang);
 
+        // 英文版放在 /en/（有自己的分享預覽），中文版在根目錄並以 ?hl=zh-TW 固定語言
+        const root = window.location.pathname.replace(/en\/?$/, '');
         const urlParams = new URLSearchParams(window.location.search);
-        urlParams.set('hl', newLang);
-        window.history.replaceState({}, '', `${window.location.pathname}?${urlParams.toString()}`);
+        if (newLang === 'en') {
+            urlParams.delete('hl');
+        } else {
+            urlParams.set('hl', newLang);
+        }
+        const query = urlParams.toString();
+        const path = newLang === 'en' ? `${root}en/` : root;
+        window.history.replaceState({}, '', query ? `${path}?${query}` : path);
     };
 
     return (
@@ -68,7 +76,7 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
             <div className={Styles.cvContainer}>
                 <Profile
                     {...personalData}
-                    qrUrl={`${ONLINE_CV_URL}?hl=${pdfLang}`}
+                    qrUrl={pdfLang === 'en' ? `${ONLINE_CV_URL}en/` : `${ONLINE_CV_URL}?hl=${pdfLang}`}
                     qrLabel={t('scanQr')}
                 />
                 {sections.map((sectionDetails, index) => {

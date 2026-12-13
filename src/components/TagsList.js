@@ -28,7 +28,7 @@ export default class TagsList extends React.Component {
 
         return (
             <Section title={title} content={description} icon={icon}>
-                <PureTagList tags={items} tagClass={'is-primary'} />
+                <PureTagList tags={items} tagClass={'is-link'} />
             </Section>
         );
     }
