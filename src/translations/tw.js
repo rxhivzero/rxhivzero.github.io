@@ -37,7 +37,7 @@ const tw = {
                         company: '維車資安 VicOne（趨勢科技子公司）',
                         companyWebSite: 'https://vicone.com/',
                         companyMeta: '',
-                        datesBetween: '2025.12 - 至今',
+                        datesBetween: '2025.12 - 2026.12',
                         descriptionTags: [
                             'React',
                             'TypeScript',

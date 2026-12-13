@@ -37,7 +37,7 @@ const en = {
                         company: 'VicOne (a Trend Micro subsidiary)',
                         companyWebSite: 'https://vicone.com/',
                         companyMeta: '',
-                        datesBetween: '2025.12 - Present',
+                        datesBetween: '2025.12 - 2026.12',
                         descriptionTags: [
                             'React',
                             'TypeScript',
