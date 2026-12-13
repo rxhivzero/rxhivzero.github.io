@@ -363,6 +363,11 @@ hr {
         margin: 0px;
     }
 
+    // 列印時區塊間距縮小，讓 PDF 維持 4 頁
+    .sectionContainer + .sectionContainer .sectionTitle {
+        margin-top: 1.75rem;
+    }
+
     .commonListContainer {
         padding: 0;
         margin: 0;

@@ -59,9 +59,11 @@ const Description = ({ text }) => {
     if (lines.length <= 1) {
         return <p className={Styles.descriptionSummary}>{linkify(lines[0])}</p>;
     }
-    // Only treat the first line as a summary when the bullets below it are labelled or grouped.
+    // Only treat the first line as a summary when the bullets below it are labelled or grouped,
+    // and the first line is not itself a labelled bullet (e.g. a skills list).
     const hasLabels = lines.slice(1).some((line) => LABEL_RE.test(line) || GROUP_RE.test(line));
-    const [summary, ...highlights] = hasLabels ? lines : [null, ...lines];
+    const hasSummary = hasLabels && !LABEL_RE.test(lines[0]);
+    const [summary, ...highlights] = hasSummary ? lines : [null, ...lines];
     return (
         <div className={Styles.description}>
             {summary && <p className={Styles.descriptionSummary}>{linkify(summary)}</p>}
