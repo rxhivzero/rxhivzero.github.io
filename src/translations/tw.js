@@ -99,7 +99,7 @@ const tw = {
                         datesBetween: '2015.06 - 2017.02',
                         descriptionTags: ['React', 'Node.js', 'MongoDB', 'Nginx'],
                         description:
-                            '為券商開發證券交易平台的 Web 與後台系統，同一套下單系統提供給[玉山證券智慧下單](https://www.esunsec.com.tw/event/smart-intro/index.html)、[統一證券智慧下單](https://eservices.pscnet.com.tw/dm/smart-order/index.html)與[永豐證券行動下單](https://www.sinotrade.com.tw/ec/20161006/index.html)等券商。\n交易前端：以 React 開發證券智慧下單與智慧選股 Web，App 端以 WebView 嵌入。\n後端服務：以 Node.js 開發後台服務與 API。\n伺服器與維運：在 CentOS 與 Windows Server 上設定 Nginx、IIS 的轉址與負載平衡，並負責部署與維護。\n資料與分析：以 MongoDB 建置分散式架構與自動備份，開發證券使用者行為分析紀錄與統計圖表網站。\n技術：React、Node.js、MongoDB、Nginx、IIS。',
+                            '開發可依券商需求客製化的下單系統，以共用核心搭配各家客製功能，產品包含[玉山證券智慧下單](https://www.esunsec.com.tw/event/smart-intro/index.html)、[統一證券智慧下單](https://eservices.pscnet.com.tw/dm/smart-order/index.html)與[永豐證券行動下單](https://www.sinotrade.com.tw/ec/20161006/index.html)。\n交易前端：以 React 開發證券智慧下單與智慧選股 Web，App 端以 WebView 嵌入。\n後端服務：以 Node.js 開發後台服務與 API。\n伺服器與維運：在 CentOS 與 Windows Server 上設定 Nginx、IIS 的轉址與負載平衡，並負責部署與維護。\n資料與分析：以 MongoDB 建置分散式架構與自動備份，開發證券使用者行為分析紀錄與統計圖表網站。\n技術：React、Node.js、MongoDB、Nginx、IIS。',
                     },
                     {
                         title: '軟體研發工程師',
