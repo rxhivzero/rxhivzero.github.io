@@ -147,7 +147,7 @@ const en = {
                     },
                     {
                         title: 'Senior Frontend Engineer',
-                        company: '邦南國際',
+                        company: 'BONDSOUTH LIMITED',
                         companyWebSite: '',
                         companyMeta: '',
                         datesBetween: '2017.02 - 2018.02',
