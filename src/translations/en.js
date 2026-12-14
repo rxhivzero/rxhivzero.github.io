@@ -131,6 +131,11 @@ const en = {
                                 url: 'https://apps.apple.com/tw/app/id1062498342',
                             },
                             {
+                                src: 'projects/cofitpro.jpg',
+                                title: 'CofitPro app',
+                                url: 'https://apps.apple.com/tw/app/id1081798576',
+                            },
+                            {
                                 src: 'projects/myfitnessfactory.jpg',
                                 title: 'My Fitness Factory app',
                                 url: 'https://apps.apple.com/tw/app/id1452984430',

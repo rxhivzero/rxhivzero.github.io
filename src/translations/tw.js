@@ -131,6 +131,11 @@ const tw = {
                                 url: 'https://apps.apple.com/tw/app/id1062498342',
                             },
                             {
+                                src: 'projects/cofitpro.jpg',
+                                title: 'CofitPro 營養師專用版',
+                                url: 'https://apps.apple.com/tw/app/id1081798576',
+                            },
+                            {
                                 src: 'projects/myfitnessfactory.jpg',
                                 title: '我的健身工廠 App',
                                 url: 'https://apps.apple.com/tw/app/id1452984430',
