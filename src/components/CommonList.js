@@ -29,6 +29,7 @@ export default class CommonList extends React.Component {
                             title,
                             description,
                             descriptionTags,
+                            screenshots,
                         } = item;
 
                         const authorityNode = authorityWebSite ? (
@@ -108,6 +109,30 @@ export default class CommonList extends React.Component {
                                         </div>
                                     )}
                                     <Description text={description} />
+                                    {screenshots && screenshots.length ? (
+                                        <div className={Styles.screenshots}>
+                                            {screenshots.map(({ src, title: shotTitle, url }) => (
+                                                <a
+                                                    key={src}
+                                                    className={Styles.screenshot}
+                                                    href={getFixedUrl(url)}
+                                                    rel="noreferrer"
+                                                    target="_blank"
+                                                >
+                                                    <img
+                                                        src={`${process.env.PUBLIC_URL}/${src}`}
+                                                        alt={shotTitle}
+                                                        width="640"
+                                                        height="360"
+                                                        loading="lazy"
+                                                    />
+                                                    <span className={Styles.screenshotCaption}>
+                                                        {shotTitle}
+                                                    </span>
+                                                </a>
+                                            ))}
+                                        </div>
+                                    ) : null}
                                 </div>
                             </div>
                         );

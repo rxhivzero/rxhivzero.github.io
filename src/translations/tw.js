@@ -38,6 +38,34 @@ const tw = {
                         companyWebSite: 'https://vicone.com/',
                         companyMeta: '',
                         datesBetween: '2025.12 - 2026.12',
+                        screenshots: [
+                            {
+                                src: 'projects/vicone.jpg',
+                                title: 'VicOne 官網',
+                                url: 'https://vicone.com/',
+                            },
+                            {
+                                src: 'projects/labr7.jpg',
+                                title: 'LAB R7 官網',
+                                url: 'https://lab-r7.vicone.com/',
+                            },
+                            {
+                                src: 'projects/xnexus.jpg',
+                                title: 'xNexus 車聯網資安平台',
+                                url: 'https://vicone.com/products/xnexus/',
+                            },
+                            {
+                                src: 'projects/rhc.jpg',
+                                title: 'Robotic Hacking Community',
+                                url: 'https://robotichackingcommunity.com/',
+                            },
+                            {
+                                src: 'projects/paidb.jpg',
+                                title: 'Physical AI 漏洞資料庫',
+                                url:
+                                    'https://robotichackingcommunity.com/physical-ai-vulnerability-database.html',
+                            },
+                        ],
                         descriptionTags: [
                             'React',
                             'TypeScript',
@@ -57,6 +85,13 @@ const tw = {
                         companyWebSite: '',
                         companyMeta: '',
                         datesBetween: '2021.02 - 2024.11',
+                        screenshots: [
+                            {
+                                src: 'projects/ubit.jpg',
+                                title: 'Ubit 比特幣錢包',
+                                url: 'https://ubitme.com/',
+                            },
+                        ],
                         descriptionTags: ['Flutter', 'React', 'Vue', 'Swift', 'Kotlin'],
                         description:
                             '參與[比特幣錢包 Ubit（優幣）](https://ubitme.com/)與虛擬貨幣交易所的 Web 與 App 開發，依產品需求在 Flutter、React、Vue 與原生 App（Swift／Kotlin）等技術棧間切換，兼顧多平台的開發品質與效率。\n## 比特幣錢包 Ubit\n跨平台開發：以 Flutter 開發加密貨幣錢包與交易 App，一套程式碼同時支援 iOS、Android 與 H5 網頁版，讓使用者像使用法幣一樣使用加密貨幣。\n錢包：多鏈錢包（BTC、USDT）、充幣與提幣、QR Code 掃碼一鍵收付款、錢包內轉帳免手續費、多幣種與即時匯率，以及 KYC 身分驗證。\n買幣：快捷買幣（銀行卡、支付寶、銀聯掃碼，可依金額或數量購買）與 C2C 買幣（極速／普通購買、媒合交易員、上傳付款憑證、確認放幣）。\n賣幣：即時賣幣與預約賣幣，支援銀行卡與支付寶收款。\nOTC 場外交易：法幣與加密貨幣互相兌換，依各大交易所的即時匯率報價並快速完成兌換。\n開放支付：提供商家以加密貨幣收款的 API 與商戶管理平台（營運監控、財務對帳、充提幣）。\n## 其他產品\n虛擬貨幣交易所：以 React 開發 Web 版，以 Swift、Kotlin 原生開發 iOS／Android App，並整合第三方支付。\n行銷與品牌網站：以 Vue 開發產品行銷頁與品牌網站。\n技術：Flutter（Dart）、React、Vue、Swift（iOS）、Kotlin（Android）。',
@@ -67,6 +102,18 @@ const tw = {
                         companyWebSite: 'https://teaches.cc/',
                         companyMeta: '',
                         datesBetween: '2020.03 - 2020.11',
+                        screenshots: [
+                            {
+                                src: 'projects/teaches.jpg',
+                                title: 'Teaches 線上課程平台',
+                                url: 'https://teaches.cc/',
+                            },
+                            {
+                                src: 'projects/teaches-features.jpg',
+                                title: 'Teaches 產品功能',
+                                url: 'https://teaches.cc/features',
+                            },
+                        ],
                         descriptionTags: ['React', 'Vue'],
                         description:
                             '帶領 5~8 人前端團隊，負責 [Teaches 趣開課](https://teaches.cc/)線上教學平台的前台與[管理後台](https://teaches.cc/features)，主導前端架構設計與技術決策。\n團隊管理：分配開發任務、負責 Code Review，並制定前端開發規範（程式風格、元件規範、Git 流程）。\n教學平台前台：課程展示、直播課程、開課募資與購課付款流程。\n管理後台：課程、使用者與訂單管理。\n前端架構：規劃 React 與 Vue 專案架構，統一元件與開發流程。\n技術：React、Vue。',
@@ -77,6 +124,13 @@ const tw = {
                         companyWebSite: 'https://events.cofit.me/cofitme',
                         companyMeta: '',
                         datesBetween: '2018.03 - 2020.03',
+                        screenshots: [
+                            {
+                                src: 'projects/cofit.jpg',
+                                title: 'Cofit App',
+                                url: 'https://apps.apple.com/tw/app/id1062498342',
+                            },
+                        ],
                         descriptionTags: ['React Native'],
                         description:
                             '開發健康管理與營養諮詢平台的 App，產品包含 [Cofit 我的專屬營養師](https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342)、[CofitPro 營養師專用版](https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576)與[我的健身工廠](https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430)。\n行動 App：以 React Native 開發 iOS／Android 雙平台 App，負責 App Store 與 Google Play 上架及 CodePush 熱更新。\n健康與社群功能：健康紀錄與數據管理、即時訊息、照片與影片社群。\n電商與金流：開發電商功能，串接微信支付與綠界金流並處理付款錯誤。\n技術：React Native。',
@@ -97,6 +151,23 @@ const tw = {
                         companyWebSite: 'https://www.mitake.com.tw/',
                         companyMeta: '',
                         datesBetween: '2015.06 - 2017.02',
+                        screenshots: [
+                            {
+                                src: 'projects/esun.jpg',
+                                title: '玉山證券智慧下單',
+                                url: 'https://www.esunsec.com.tw/event/smart-intro/index.html',
+                            },
+                            {
+                                src: 'projects/president.jpg',
+                                title: '統一證券智慧下單',
+                                url: 'https://eservices.pscnet.com.tw/dm/smart-order/index.html',
+                            },
+                            {
+                                src: 'projects/sinopac.jpg',
+                                title: '永豐金證券行動下單',
+                                url: 'https://www.sinotrade.com.tw/ec/20161006/index.html',
+                            },
+                        ],
                         descriptionTags: ['React', 'Node.js', 'MongoDB', 'Nginx'],
                         description:
                             '開發可依券商需求客製化的下單系統，以共用核心搭配各家客製功能，產品包含[玉山證券智慧下單](https://www.esunsec.com.tw/event/smart-intro/index.html)、[統一證券智慧下單](https://eservices.pscnet.com.tw/dm/smart-order/index.html)與[永豐證券行動下單](https://www.sinotrade.com.tw/ec/20161006/index.html)。\n交易前端：以 React 開發證券智慧下單與智慧選股 Web，App 端以 WebView 嵌入。\n後端服務：以 Node.js 開發後台服務與 API。\n伺服器與維運：在 CentOS 與 Windows Server 上設定 Nginx、IIS 的轉址與負載平衡，並負責部署與維護。\n資料與分析：以 MongoDB 建置分散式架構與自動備份，開發證券使用者行為分析紀錄與統計圖表網站。\n技術：React、Node.js、MongoDB、Nginx、IIS。',
