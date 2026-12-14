@@ -183,6 +183,14 @@ const en = {
                         companyWebSite: 'https://www.qnap.com',
                         companyMeta: '',
                         datesBetween: '2014.10 - 2015.05',
+                        screenshots: [
+                            {
+                                src: 'projects/qnap.jpg',
+                                title: 'Signage Station',
+                                url:
+                                    'https://www.qnap.com/en/news/2014/qnap-launches-free-digital-signage-app-for-turbo-nas-benefiting-small-businesses-and-personal-profile-promotion',
+                            },
+                        ],
                         descriptionTags: ['Angular', 'Node.js'],
                         description:
                             'Built the front end and admin system of [Signage Station](https://www.qnap.com/en/news/2014/qnap-launches-free-digital-signage-app-for-turbo-nas-benefiting-small-businesses-and-personal-profile-promotion), a NAS digital signage product, covering signage design, content management and remote control.\nFrontend: built the signage front end and admin console in Angular.\nBackend: built backend services in Node.js and PHP.\nSystem integration: integrated with the NAS system to control signage content remotely.\nTech: Angular, Node.js, PHP.',
