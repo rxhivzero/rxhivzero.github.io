@@ -130,6 +130,11 @@ const tw = {
                                 title: 'Cofit App',
                                 url: 'https://apps.apple.com/tw/app/id1062498342',
                             },
+                            {
+                                src: 'projects/myfitnessfactory.jpg',
+                                title: '我的健身工廠 App',
+                                url: 'https://apps.apple.com/tw/app/id1452984430',
+                            },
                         ],
                         descriptionTags: ['React Native'],
                         description:

@@ -130,6 +130,11 @@ const en = {
                                 title: 'Cofit app',
                                 url: 'https://apps.apple.com/tw/app/id1062498342',
                             },
+                            {
+                                src: 'projects/myfitnessfactory.jpg',
+                                title: 'My Fitness Factory app',
+                                url: 'https://apps.apple.com/tw/app/id1452984430',
+                            },
                         ],
                         descriptionTags: ['React Native'],
                         description:
