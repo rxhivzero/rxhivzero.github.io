@@ -23,7 +23,7 @@ const en = {
                 type: 'text',
                 title: 'Summary',
                 content:
-                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nBuilt brokerage order systems, a Bitcoin wallet and a crypto exchange, and led a frontend team of 5–8.\nRecent focus: AI agent automation, SEO/GEO optimization and website security.',
+                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nSpecialized in React, Node.js, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nBuilt brokerage order systems, a Bitcoin wallet and a crypto exchange, and led a frontend team of 5–8.\nRecently focused on AI agent automation, SEO/GEO optimization and website security.',
                 icon: 'usertie',
             },
             {
