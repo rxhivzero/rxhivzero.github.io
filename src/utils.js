@@ -5,7 +5,7 @@ export const formatAnchorValue = (type, value) => {
         case 'email':
             return `mailto:${value}`;
         case 'phone':
-            return `tel:${value}`;
+            return `tel:${value.replace(/\s/g, '')}`;
         case 'location':
             return `https://maps.google.com/?q=${encodeURIComponent(value)}`;
         case 'website':

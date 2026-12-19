@@ -5,16 +5,20 @@ const en = {
     scanQr: 'Scan to view online',
     cvData: {
         personalData: {
-            name: '施凱中 Kai',
+            name: 'Kai Chung Shih',
             title: 'Senior Full Stack Engineer',
             image: image,
             contacts: [
                 { type: 'email', value: 'rxhivzero@gmail.com' },
-                { type: 'phone', value: '0955506959' },
+                { type: 'phone', value: '+886 955 506 959' },
                 { type: 'location', value: 'New Taipei City, Taiwan' },
                 { type: 'github', value: 'https://github.com/rxhivzero' },
                 // { type: 'website', value: 'https://github.com/rxhivzero' },
-                // { type: 'linkedin', value: 'linkedin.com/in/notexists' },
+                {
+                    type: 'linkedin',
+                    value: 'linkedin.com/in/kai-chung-shih-877035a9',
+                    label: 'in/kai-chung-shih-877035a9',
+                },
                 // { type: 'twitter', value: 'twitter.com/404' },
             ],
         },
@@ -94,11 +98,11 @@ const en = {
                         ],
                         descriptionTags: ['Flutter', 'React', 'Vue', 'Swift', 'Kotlin'],
                         description:
-                            'Built web and mobile apps for the [Ubit Bitcoin wallet](https://ubitme.com/) and a cryptocurrency exchange, switching between Flutter, React, Vue and native mobile development (Swift / Kotlin) as each product required while keeping quality and delivery speed consistent across platforms.\n## Ubit Bitcoin wallet\nCross-platform: built the crypto wallet and trading app in Flutter from a single codebase for iOS, Android and mobile web, so using crypto feels as simple as using cash.\nWallet: multi-chain wallet (BTC, USDT), deposits and withdrawals, one-tap QR code send and receive, fee-free transfers between Ubit wallets, multi-currency support with live exchange rates, and KYC identity verification.\nBuying: express buy (bank card, Alipay, UnionPay QR; by amount or quantity) and C2C buy (instant or standard orders, trader matching, payment proof upload, release confirmation).\nSelling: instant and scheduled sell orders, paid out to bank card or Alipay.\nOTC trading: exchange between fiat and crypto at live rates aggregated from major exchanges.\nOpen payments: merchant APIs and a merchant console (operations monitoring, reconciliation, deposits and withdrawals) for accepting crypto payments.\n## Other products\nCrypto exchange: built the web version in React and native iOS / Android apps in Swift and Kotlin, with third-party payment integration.\nMarketing & brand sites: built product landing pages and brand websites in Vue.\nTech: Flutter (Dart), React, Vue, Swift (iOS), Kotlin (Android).',
+                            'Built web and mobile apps for the [Ubit Bitcoin wallet](https://ubitme.com/) and a cryptocurrency exchange, switching between Flutter, React, Vue and native mobile development (Swift / Kotlin) as each product required while keeping quality and delivery speed consistent across platforms.\n## Ubit Bitcoin wallet\nCross-platform: built the crypto wallet and trading app in Flutter from a single codebase for iOS, Android and mobile web, so using crypto feels as simple as using cash.\nWallet: multi-chain wallet (BTC, USDT), deposits and withdrawals, one-tap QR code send and receive, fee-free transfers between Ubit wallets, multi-currency support with live exchange rates, and KYC identity verification.\nBuying, selling & OTC: express buy, C2C buy (trader matching, release confirmation), instant and scheduled sell orders, and fiat-crypto exchange at live rates aggregated from major exchanges, with bank card, Alipay and UnionPay support.\nOpen payments: merchant APIs and a merchant console (operations monitoring, reconciliation, deposits and withdrawals) for accepting crypto payments.\n## Other products\nCrypto exchange: built the web version in React and native iOS / Android apps in Swift and Kotlin, with third-party payment integration.\nMarketing & brand sites: built product landing pages and brand websites in Vue.\nTech: Flutter (Dart), React, Vue, Swift (iOS), Kotlin (Android).',
                     },
                     {
                         title: 'Frontend Lead',
-                        company: 'Teaches (焦點會議科技)',
+                        company: 'Teaches',
                         companyWebSite: 'https://teaches.cc/',
                         companyMeta: '',
                         datesBetween: '2020.03 - 2020.11',

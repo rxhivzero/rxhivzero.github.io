@@ -14,7 +14,11 @@ const tw = {
                 { type: 'location', value: '新北市' },
                 { type: 'github', value: 'https://github.com/rxhivzero' },
                 // { type: 'website', value: 'https://github.com/rxhivzero' },
-                // { type: 'linkedin', value: 'linkedin.com/in/notexists' },
+                {
+                    type: 'linkedin',
+                    value: 'linkedin.com/in/kai-chung-shih-877035a9',
+                    label: 'in/kai-chung-shih-877035a9',
+                },
                 // { type: 'twitter', value: 'twitter.com/404' },
             ],
         },
@@ -94,7 +98,7 @@ const tw = {
                         ],
                         descriptionTags: ['Flutter', 'React', 'Vue', 'Swift', 'Kotlin'],
                         description:
-                            '參與[比特幣錢包 Ubit（優幣）](https://ubitme.com/)與虛擬貨幣交易所的 Web 與 App 開發，依產品需求在 Flutter、React、Vue 與原生 App（Swift／Kotlin）等技術棧間切換，兼顧多平台的開發品質與效率。\n## 比特幣錢包 Ubit\n跨平台開發：以 Flutter 開發加密貨幣錢包與交易 App，一套程式碼同時支援 iOS、Android 與 H5 網頁版，讓使用者像使用法幣一樣使用加密貨幣。\n錢包：多鏈錢包（BTC、USDT）、充幣與提幣、QR Code 掃碼一鍵收付款、錢包內轉帳免手續費、多幣種與即時匯率，以及 KYC 身分驗證。\n買幣：快捷買幣（銀行卡、支付寶、銀聯掃碼，可依金額或數量購買）與 C2C 買幣（極速／普通購買、媒合交易員、上傳付款憑證、確認放幣）。\n賣幣：即時賣幣與預約賣幣，支援銀行卡與支付寶收款。\nOTC 場外交易：法幣與加密貨幣互相兌換，依各大交易所的即時匯率報價並快速完成兌換。\n開放支付：提供商家以加密貨幣收款的 API 與商戶管理平台（營運監控、財務對帳、充提幣）。\n## 其他產品\n虛擬貨幣交易所：以 React 開發 Web 版，以 Swift、Kotlin 原生開發 iOS／Android App，並整合第三方支付。\n行銷與品牌網站：以 Vue 開發產品行銷頁與品牌網站。\n技術：Flutter（Dart）、React、Vue、Swift（iOS）、Kotlin（Android）。',
+                            '參與[比特幣錢包 Ubit（優幣）](https://ubitme.com/)與虛擬貨幣交易所的 Web 與 App 開發，依產品需求在 Flutter、React、Vue 與原生 App（Swift／Kotlin）等技術棧間切換，兼顧多平台的開發品質與效率。\n## 比特幣錢包 Ubit\n跨平台開發：以 Flutter 開發加密貨幣錢包與交易 App，一套程式碼同時支援 iOS、Android 與 H5 網頁版，讓使用者像使用法幣一樣使用加密貨幣。\n錢包：多鏈錢包（BTC、USDT）、充幣與提幣、QR Code 掃碼一鍵收付款、錢包內轉帳免手續費、多幣種與即時匯率，以及 KYC 身分驗證。\n買賣幣與 OTC：快捷買幣、C2C 買幣（媒合交易員、確認放幣）、即時與預約賣幣，以及依各大交易所即時匯率報價的法幣兌換，支援銀行卡、支付寶與銀聯。\n開放支付：提供商家以加密貨幣收款的 API 與商戶管理平台（營運監控、財務對帳、充提幣）。\n## 其他產品\n虛擬貨幣交易所：以 React 開發 Web 版，以 Swift、Kotlin 原生開發 iOS／Android App，並整合第三方支付。\n行銷與品牌網站：以 Vue 開發產品行銷頁與品牌網站。\n技術：Flutter（Dart）、React、Vue、Swift（iOS）、Kotlin（Android）。',
                     },
                     {
                         title: '前端主管',

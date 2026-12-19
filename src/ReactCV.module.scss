@@ -308,7 +308,7 @@ hr {
 
     // 以根字級縮小列印版面（zoom 會讓 Chrome 多出空白頁）
     :global(html) {
-        font-size: 13.5px !important;
+        font-size: 13.3px !important;
     }
 
     .appContainer {
@@ -336,18 +336,21 @@ hr {
     .sectionTitle,
     .project-group > :first-child {
         break-inside: avoid;
+        padding-bottom: 140px;
+        margin-bottom: calc(0.75rem - 140px) !important;
+    }
 
-        &::after {
-            content: '';
-            display: block;
-            height: 140px;
-            margin-bottom: -140px;
-        }
+    // 工作經歷的公司、職稱、標籤不拆頁，並預留空間讓說明至少有幾行跟在同一頁
+    .itemHeader {
+        break-inside: avoid;
+        padding-bottom: 60px;
+        margin-bottom: -60px;
     }
 
     // 最後一個區塊不預留、去掉尾端留白，避免多出空白頁
-    .sectionContainer:last-child .sectionTitle::after {
-        display: none;
+    .sectionContainer:last-child .sectionTitle {
+        padding-bottom: 0;
+        margin-bottom: 0.75rem !important;
     }
 
     .appContainer,

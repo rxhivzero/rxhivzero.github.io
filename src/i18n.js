@@ -11,6 +11,15 @@ const sitePath = pathname.replace(/en\/?$/, '');
 
 export const pathForLang = (lang) => (lang === 'en' ? `${sitePath}en/` : sitePath);
 
+// 圖片、PDF 都用相對路徑（./static/...），而語言切換會用 replaceState 在 / 與 /en/ 之間換網址，
+// 所以把基準固定在網站根目錄，否則換到 /en/ 後會變成 /en/static/... 而 404。
+let base = document.querySelector('base');
+if (!base) {
+    base = document.createElement('base');
+    document.head.prepend(base);
+}
+base.href = new URL(sitePath, window.location.origin).href;
+
 const urlParams = new URLSearchParams(search);
 const legacyLang = urlParams.get('hl');
 const defaultLang = LANGS.includes(legacyLang) ? legacyLang : /\/en\/?$/.test(pathname) ? 'en' : 'zh-TW';

@@ -61,44 +61,46 @@ export default class CommonList extends React.Component {
                                     !compact && !description && Styles.shortItem,
                                 )}
                             >
-                                {!compact && (
-                                    <div
-                                        className={mergeClassNames(
-                                            BulmaCSS.level,
-                                            BulmaCSS['is-marginless'],
-                                            BulmaCSS['is-paddingless'],
-                                        )}
-                                    >
-                                        <h5
+                                <div className={description ? Styles.itemHeader : undefined}>
+                                    {!compact && (
+                                        <div
                                             className={mergeClassNames(
-                                                BulmaCSS.title,
+                                                BulmaCSS.level,
                                                 BulmaCSS['is-marginless'],
-                                                BulmaCSS['level-left'],
-                                                BulmaCSS['is-size-5'],
+                                                BulmaCSS['is-paddingless'],
                                             )}
                                         >
-                                            {heading}
-                                        </h5>
-                                        <span className={mergeClassNames(BulmaCSS['level-right'])}>
-                                            {rightSide}
-                                        </span>
-                                    </div>
-                                )}
-                                <h6
-                                    className={mergeClassNames(
-                                        BulmaCSS.subtitle,
-                                        Styles.companyTitle,
-                                        BulmaCSS['is-size-6'],
+                                            <h5
+                                                className={mergeClassNames(
+                                                    BulmaCSS.title,
+                                                    BulmaCSS['is-marginless'],
+                                                    BulmaCSS['level-left'],
+                                                    BulmaCSS['is-size-5'],
+                                                )}
+                                            >
+                                                {heading}
+                                            </h5>
+                                            <span
+                                                className={mergeClassNames(BulmaCSS['level-right'])}
+                                            >
+                                                {rightSide}
+                                            </span>
+                                        </div>
                                     )}
-                                >
-                                    {subheading}
-                                </h6>
-                                {authorityMeta ? (
-                                    <span
-                                        className={mergeClassNames(Styles.companyMeta)}
-                                    >{`(${authorityMeta})`}</span>
-                                ) : null}
-                                <div>
+                                    <h6
+                                        className={mergeClassNames(
+                                            BulmaCSS.subtitle,
+                                            Styles.companyTitle,
+                                            BulmaCSS['is-size-6'],
+                                        )}
+                                    >
+                                        {subheading}
+                                    </h6>
+                                    {authorityMeta ? (
+                                        <span
+                                            className={mergeClassNames(Styles.companyMeta)}
+                                        >{`(${authorityMeta})`}</span>
+                                    ) : null}
                                     {descriptionTags && (
                                         <div className={Styles.descriptionTags}>
                                             <PureTagList
@@ -108,6 +110,8 @@ export default class CommonList extends React.Component {
                                             />
                                         </div>
                                     )}
+                                </div>
+                                <div>
                                     <Description text={description} />
                                     {screenshots && screenshots.length ? (
                                         <div className={Styles.screenshots}>

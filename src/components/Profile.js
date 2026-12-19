@@ -43,7 +43,7 @@ class ContactList extends React.Component {
                                 rel="noreferrer"
                                 target="_blank"
                             >
-                                {item.value}
+                                {item.label || item.value}
                             </a>
                         </div>
                     );
